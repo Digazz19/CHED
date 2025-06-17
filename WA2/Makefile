@@ -1,7 +1,11 @@
 # Compiladores
 CC       := gcc
 NVCC     := nvcc
+<<<<<<< HEAD
+SYCLXX   := dpcpp 
+=======
 SYCLXX   := dpcpp  # usa clang++ com backend CUDA
+>>>>>>> 9d0fb27c93cb398ee196da3e1bf68b743261617c
 
 # Flags
 CFLAGS   := -Wall -Wextra -g -O2 -ftree-vectorize -ffast-math -fopenmp
