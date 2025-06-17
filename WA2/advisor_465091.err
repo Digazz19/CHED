@@ -1,0 +1,8 @@
+/eb/x86_64/software/binutils/2.42-GCCcore-13.3.0/bin/ld: cannot open output file bin/sparseCSR: No such file or directory
+collect2: error: ld returned 1 exit status
+advisor: Warning: The Roofline is a special batch mode of data collection. It runs two analyses one by one. There are Survey Analysis and Trip Counts Analysis with FLOP respectively.
+advisor: Starting command line: advisor --collect survey --project-dir ./adv_roofline -- ./bin/sparseCSR
+Intel(R) Advisor Command Line Tool
+Copyright (C) 2009-2024 Intel Corporation. All rights reserved.
+advisor: Error: Cannot find application file "./bin/sparseCSR".
+advisor: Error: A user error was detected during application execution.

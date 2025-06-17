@@ -1,0 +1,5 @@
+362 [140047841330944] INFO mrtehelpers.mrteenv <> - Product libs directory: /share/apps-x86/ohpc/pub/apps/intel/oneapi/advisor/2024.2/lib64
+363 [140047841330944] INFO mrtehelpers.mrteenv <> - File mask: advixe_samplingmrte_clrprof*
+393 [140047841330944] INFO mrtehelpers.mrteenv <> - File name: lib
+394 [140047841330944] ERROR mrtehelpers.mrteenv <> - Failed to init shared library lib located at /share/apps-x86/ohpc/pub/apps/intel/oneapi/advisor/2024.2/lib64, at file: vcs/mrtehelpers3/src/mrteenv/mrte_profiling_initializer.cpp:361
+394 [140047841330944] ERROR mrtehelpers.mrteenv <> - CLR support is disabled because profiler GUID is empty, at file: vcs/mrtehelpers3/src/mrteenv/mrte_profiling_initializer.cpp:185
