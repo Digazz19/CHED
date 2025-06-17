@@ -1,0 +1,8 @@
+advisor: Warning: The Roofline is a special batch mode of data collection. It runs two analyses one by one. There are Survey Analysis and Trip Counts Analysis with FLOP respectively.
+advisor: Starting command line: advisor --collect survey --project-dir ./adv_roofline -- ./bin/sparseCSR
+Intel(R) Advisor Command Line Tool
+Copyright (C) 2009-2024 Intel Corporation. All rights reserved.
+advisor: Opening result  0 %                                                   advisor: Opening result  0 % Finalizing results                                advisor: Opening result 75 % Finalizing results                                advisor: Opening result 75 % done                                              
+advisor: Opening result 100 % done                                             
+advisor: Error: Data loading failed.
+advisor: Error: Incompatible database schema
