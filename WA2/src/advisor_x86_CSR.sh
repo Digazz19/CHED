@@ -1,5 +1,5 @@
 #!/bin/bash
-#SBATCH --job-name=advisor_roofline
+#SBATCH --job-name=advisor_roofline_CSR
 #SBATCH --nodes=1
 #SBATCH --exclusive
 #SBATCH --time=03:00:00
@@ -17,4 +17,4 @@ mkdir -p bin
 make clean
 make sparseCSR
 
-advisor --collect=roofline --project-dir=./adv_roofline -- ./bin/sparseCSR
+advisor --collect=roofline --project-dir=./adv_roofline_CSR -- ./bin/sparseCSR

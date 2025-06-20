@@ -3,7 +3,7 @@
 
 <msg id="1" tool="runtool">
   <type>log-start</type>
-  <arg>2025/06/20 00:58:01</arg>
+  <arg>2025/06/20 01:21:55</arg>
 </msg>
 <msg id="2" tool="runtool">
   <type>bandwidth-measurement-starts</type>
@@ -21,150 +21,143 @@
 <msg id="6" tool="trc">
   <type>PROCESS_START</type>
   <arg>/home/mca53926/CHED/CHED-WA2/WA2/bin/sparse</arg>
-  <arg>59788</arg>
+  <arg>72835</arg>
   <severity>INFO</severity>
-  <timestamp>Fri Jun 20 00:58:36 2025</timestamp>
+  <timestamp>Fri Jun 20 01:22:30 2025</timestamp>
 </msg>
 <msg id="7" tool="trc">
-  <type>FAIL_READ_FILE</type>
-  <arg>/home/mca53926/CHED/CHED-WA2/WA2/adv_roofline/e000/callstacks.def</arg>
-  <arg>4</arg>
-  <severity>ERROR</severity>
-  <timestamp>Fri Jun 20 00:58:36 2025</timestamp>
-</msg>
-<msg id="8" tool="trc">
   <type>PROCESS_ANALYSIS_MODE</type>
   <arg>full</arg>
   <severity>INFO</severity>
-  <timestamp>Fri Jun 20 00:58:36 2025</timestamp>
+  <timestamp>Fri Jun 20 01:22:30 2025</timestamp>
 </msg>
-<msg id="9" tool="trc">
+<msg id="8" tool="trc">
   <type>LOAD_MODULE</type>
   <arg>/home/mca53926/CHED/CHED-WA2/WA2/bin/sparse</arg>
   <arg>0x400000</arg>
   <arg>0x40406f</arg>
   <arg>yes</arg>
   <severity>INFO</severity>
-  <timestamp>Fri Jun 20 00:58:36 2025</timestamp>
+  <timestamp>Fri Jun 20 01:22:30 2025</timestamp>
+</msg>
+<msg id="9" tool="trc">
+  <type>LOAD_MODULE</type>
+  <arg>/lib64/ld-linux-x86-64.so.2</arg>
+  <arg>0x7f5353bd4000</arg>
+  <arg>0x7f5353e021cf</arg>
+  <arg>yes</arg>
+  <severity>INFO</severity>
+  <timestamp>Fri Jun 20 01:22:30 2025</timestamp>
 </msg>
 <msg id="10" tool="trc">
   <type>LOAD_MODULE</type>
-  <arg>/lib64/ld-linux-x86-64.so.2</arg>
-  <arg>0x7ff9425ab000</arg>
-  <arg>0x7ff9427d91cf</arg>
-  <arg>yes</arg>
+  <arg>[vdso]</arg>
+  <arg>0x7fffdadec000</arg>
+  <arg>0x7fffdadecf5c</arg>
+  <arg>no</arg>
   <severity>INFO</severity>
-  <timestamp>Fri Jun 20 00:58:36 2025</timestamp>
+  <timestamp>Fri Jun 20 01:22:30 2025</timestamp>
 </msg>
 <msg id="11" tool="trc">
   <type>LOAD_MODULE</type>
-  <arg>[vdso]</arg>
-  <arg>0x7ffc611c4000</arg>
-  <arg>0x7ffc611c4f5c</arg>
-  <arg>no</arg>
+  <arg>/eb/x86_64/software/GCCcore/13.3.0/lib64/libgomp.so.1</arg>
+  <arg>0x7f533f2ac000</arg>
+  <arg>0x7f533f2fb98f</arg>
+  <arg>yes</arg>
   <severity>INFO</severity>
-  <timestamp>Fri Jun 20 00:58:36 2025</timestamp>
+  <timestamp>Fri Jun 20 01:22:30 2025</timestamp>
 </msg>
 <msg id="12" tool="trc">
   <type>LOAD_MODULE</type>
-  <arg>/eb/x86_64/software/GCCcore/13.3.0/lib64/libgomp.so.1</arg>
-  <arg>0x7ff92dc8e000</arg>
-  <arg>0x7ff92dcdd98f</arg>
+  <arg>/lib64/libpthread.so.0</arg>
+  <arg>0x7f533ef0d000</arg>
+  <arg>0x7f533f12c4bf</arg>
   <arg>yes</arg>
   <severity>INFO</severity>
-  <timestamp>Fri Jun 20 00:58:36 2025</timestamp>
+  <timestamp>Fri Jun 20 01:22:30 2025</timestamp>
 </msg>
 <msg id="13" tool="trc">
   <type>LOAD_MODULE</type>
-  <arg>/lib64/libpthread.so.0</arg>
-  <arg>0x7ff92d8f2000</arg>
-  <arg>0x7ff92db114bf</arg>
+  <arg>/lib64/libc.so.6</arg>
+  <arg>0x7f533eb47000</arg>
+  <arg>0x7f533ef0b73f</arg>
   <arg>yes</arg>
   <severity>INFO</severity>
-  <timestamp>Fri Jun 20 00:58:36 2025</timestamp>
+  <timestamp>Fri Jun 20 01:22:30 2025</timestamp>
 </msg>
 <msg id="14" tool="trc">
   <type>LOAD_MODULE</type>
-  <arg>/lib64/libc.so.6</arg>
-  <arg>0x7ff92d526000</arg>
-  <arg>0x7ff92d8ea73f</arg>
+  <arg>/lib64/libdl.so.2</arg>
+  <arg>0x7f533e877000</arg>
+  <arg>0x7f533ea7a12f</arg>
   <arg>yes</arg>
   <severity>INFO</severity>
-  <timestamp>Fri Jun 20 00:58:36 2025</timestamp>
+  <timestamp>Fri Jun 20 01:22:30 2025</timestamp>
 </msg>
 <msg id="15" tool="trc">
-  <type>LOAD_MODULE</type>
-  <arg>/lib64/libdl.so.2</arg>
-  <arg>0x7ff92d257000</arg>
-  <arg>0x7ff92d45a12f</arg>
-  <arg>yes</arg>
+  <type>UNLOAD_MODULE</type>
+  <arg>/home/mca53926/CHED/CHED-WA2/WA2/bin/sparse</arg>
   <severity>INFO</severity>
-  <timestamp>Fri Jun 20 00:58:36 2025</timestamp>
+  <timestamp>Fri Jun 20 01:22:31 2025</timestamp>
 </msg>
 <msg id="16" tool="trc">
   <type>UNLOAD_MODULE</type>
-  <arg>/home/mca53926/CHED/CHED-WA2/WA2/bin/sparse</arg>
+  <arg>/lib64/ld-linux-x86-64.so.2</arg>
   <severity>INFO</severity>
-  <timestamp>Fri Jun 20 00:58:37 2025</timestamp>
+  <timestamp>Fri Jun 20 01:22:31 2025</timestamp>
 </msg>
 <msg id="17" tool="trc">
   <type>UNLOAD_MODULE</type>
-  <arg>/lib64/ld-linux-x86-64.so.2</arg>
+  <arg>[vdso]</arg>
   <severity>INFO</severity>
-  <timestamp>Fri Jun 20 00:58:37 2025</timestamp>
+  <timestamp>Fri Jun 20 01:22:31 2025</timestamp>
 </msg>
 <msg id="18" tool="trc">
   <type>UNLOAD_MODULE</type>
-  <arg>[vdso]</arg>
+  <arg>/eb/x86_64/software/GCCcore/13.3.0/lib64/libgomp.so.1</arg>
   <severity>INFO</severity>
-  <timestamp>Fri Jun 20 00:58:37 2025</timestamp>
+  <timestamp>Fri Jun 20 01:22:31 2025</timestamp>
 </msg>
 <msg id="19" tool="trc">
   <type>UNLOAD_MODULE</type>
-  <arg>/eb/x86_64/software/GCCcore/13.3.0/lib64/libgomp.so.1</arg>
+  <arg>/lib64/libpthread.so.0</arg>
   <severity>INFO</severity>
-  <timestamp>Fri Jun 20 00:58:37 2025</timestamp>
+  <timestamp>Fri Jun 20 01:22:31 2025</timestamp>
 </msg>
 <msg id="20" tool="trc">
   <type>UNLOAD_MODULE</type>
-  <arg>/lib64/libpthread.so.0</arg>
+  <arg>/lib64/libc.so.6</arg>
   <severity>INFO</severity>
-  <timestamp>Fri Jun 20 00:58:37 2025</timestamp>
+  <timestamp>Fri Jun 20 01:22:31 2025</timestamp>
 </msg>
 <msg id="21" tool="trc">
   <type>UNLOAD_MODULE</type>
-  <arg>/lib64/libc.so.6</arg>
-  <severity>INFO</severity>
-  <timestamp>Fri Jun 20 00:58:37 2025</timestamp>
-</msg>
-<msg id="22" tool="trc">
-  <type>UNLOAD_MODULE</type>
   <arg>/lib64/libdl.so.2</arg>
   <severity>INFO</severity>
-  <timestamp>Fri Jun 20 00:58:37 2025</timestamp>
+  <timestamp>Fri Jun 20 01:22:31 2025</timestamp>
 </msg>
-<msg id="23" tool="trc">
+<msg id="22" tool="trc">
   <type>PROCESS_FINISH</type>
   <arg>/home/mca53926/CHED/CHED-WA2/WA2/bin/sparse</arg>
-  <arg>59788</arg>
+  <arg>72835</arg>
   <arg>0x0</arg>
   <severity>INFO</severity>
-  <timestamp>Fri Jun 20 00:58:37 2025</timestamp>
+  <timestamp>Fri Jun 20 01:22:31 2025</timestamp>
 </msg>
-<msg id="24" tool="runtool">
+<msg id="23" tool="runtool">
   <type>app-exit-code</type>
   <arg>0</arg>
 </msg>
-<msg id="25" tool="runtool">
+<msg id="24" tool="runtool">
   <type>marker-file</type>
   <arg>/home/mca53926/CHED/CHED-WA2/WA2/adv_roofline/e000/trc000/trc000.advixe</arg>
 </msg>
-<msg id="26" tool="runtool">
+<msg id="25" tool="runtool">
   <type>collector-done</type>
 </msg>
-<msg id="27" tool="runtool">
+<msg id="26" tool="runtool">
   <type>log-end</type>
-  <arg>2025/06/20 00:58:40</arg>
+  <arg>2025/06/20 01:22:34</arg>
 </msg>
 
 </log>

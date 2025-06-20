@@ -1,8 +1,8 @@
 -r
-/home/mca53926/CHED/CHED-WA2/WA2/adv_roofline/e000/trc000
+/home/mca53926/CHED/CHED-WA2/WA2/adv_roofline_CSR/e000/trc000
 -quiet
 -cs-file
-/home/mca53926/CHED/CHED-WA2/WA2/adv_roofline/e000/callstacks.def
+/home/mca53926/CHED/CHED-WA2/WA2/adv_roofline_CSR/e000/callstacks.def
 --cs-mode=no-count-loops,no-count-flops,stl-profiling,stack-stitching
 --target-loops=n
 --count-flops

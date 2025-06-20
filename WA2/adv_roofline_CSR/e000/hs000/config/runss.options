@@ -1,5 +1,5 @@
 -r
-/home/mca53926/CHED/CHED-WA2/WA2/adv_roofline/e000/hs000
+/home/mca53926/CHED/CHED-WA2/WA2/adv_roofline_CSR/e000/hs000
 -quiet
 --mrte-mode=auto
 --follow-child

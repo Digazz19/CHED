@@ -1,5 +1,5 @@
 
-=== Start: [2025/06/20 00:58:01] === 
+=== Start: [2025/06/20 01:21:55] === 
 Peak bandwidth measurement started...
 Peak bandwidth measurement finished.
 Analysis started...
@@ -7,4 +7,4 @@ Result file: /home/mca53926/CHED/CHED-WA2/WA2/adv_roofline/e000/trc000/trc000.ad
 Application exit code: 0 
 Result file: /home/mca53926/CHED/CHED-WA2/WA2/adv_roofline/e000/trc000/trc000.advixe 
 Analysis completed
-=== End: [2025/06/20 00:58:40] === 
+=== End: [2025/06/20 01:22:34] === 

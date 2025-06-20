@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <root>
  <rdmgr>
-  <timestamp type="u64_t">1750377480</timestamp>
-  <hostname type="string">cnx030</hostname>
+  <timestamp type="u64_t">1750378914</timestamp>
+  <hostname type="string">cnx035</hostname>
   <os type="string">linux</os>
   <product type="string">Intel® Advisor 2024.2.0</product>
   <buildNumber type="s32_t">615539</buildNumber>
@@ -15,9 +15,9 @@
   <CPUStepping type="s32_t">0</CPUStepping>
   <CPUBrandName type="string">AMD EPYC 7742 64-Core Processor</CPUBrandName>
   <isa type="string">avx2</isa>
-  <collectionTimeBegin type="u64_t">1750377481</collectionTimeBegin>
-  <collectionTimeEnd type="u64_t">1750377520</collectionTimeEnd>
-  <finalizationTimeBegin type="u64_t">1750377522</finalizationTimeBegin>
-  <finalizationTimeEnd type="u64_t">1750377535</finalizationTimeEnd>
+  <collectionTimeBegin type="u64_t">1750378915</collectionTimeBegin>
+  <collectionTimeEnd type="u64_t">1750378954</collectionTimeEnd>
+  <finalizationTimeBegin type="u64_t">1750378955</finalizationTimeBegin>
+  <finalizationTimeEnd type="u64_t">1750378965</finalizationTimeEnd>
  </rdmgr>
 </root>

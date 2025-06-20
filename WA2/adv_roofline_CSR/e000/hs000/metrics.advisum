@@ -2,84 +2,84 @@
 
 <bag xmlns:boolean="http://www.w3.org/2001/XMLSchema#boolean" xmlns:double="http://www.intel.com/2001/XMLSchema#double" xmlns:int="http://www.w3.org/2001/XMLSchema#int" xmlns:unsignedInt="http://www.w3.org/2001/XMLSchema#unsignedInt">
  <RoofItems arrayOf="roofItem">
-  <roofItem double:bandwidth="42.971094360000002" name="DRAM Bandwidth (single node)">
+  <roofItem double:bandwidth="42.954430456000004" name="DRAM Bandwidth (single node)">
    <types boolean:multiThreaded="true" boolean:memory="true"/>
   </roofItem>
-  <roofItem double:bandwidth="85.913905917000008" name="DRAM Bandwidth (single node)">
+  <roofItem double:bandwidth="85.892220688999998" name="DRAM Bandwidth (single node)">
    <types boolean:multiThreaded="true" boolean:memory="true"/>
   </roofItem>
-  <roofItem double:bandwidth="128.80315065300002" name="DRAM Bandwidth (single node)">
+  <roofItem double:bandwidth="128.741562058" name="DRAM Bandwidth (single node)">
    <types boolean:multiThreaded="true" boolean:memory="true"/>
   </roofItem>
-  <roofItem double:bandwidth="171.68298879400001" name="DRAM Bandwidth (single node)">
+  <roofItem double:bandwidth="171.64065617600002" name="DRAM Bandwidth (single node)">
    <types boolean:multiThreaded="true" boolean:memory="true"/>
   </roofItem>
-  <roofItem double:bandwidth="214.68629235900002" name="DRAM Bandwidth (single node)">
+  <roofItem double:bandwidth="214.469470535" name="DRAM Bandwidth (single node)">
    <types boolean:multiThreaded="true" boolean:memory="true"/>
   </roofItem>
-  <roofItem double:bandwidth="257.621295761" name="DRAM Bandwidth (single node)">
+  <roofItem double:bandwidth="257.319422438" name="DRAM Bandwidth (single node)">
    <types boolean:multiThreaded="true" boolean:memory="true"/>
   </roofItem>
-  <roofItem double:bandwidth="299.80670427800004" name="DRAM Bandwidth (single node)">
+  <roofItem double:bandwidth="300.28221700800003" name="DRAM Bandwidth (single node)">
    <types boolean:multiThreaded="true" boolean:memory="true"/>
   </roofItem>
-  <roofItem double:bandwidth="343.53449874800003" name="DRAM Bandwidth">
+  <roofItem double:bandwidth="343.30725346500003" name="DRAM Bandwidth">
    <types boolean:multiThreaded="true" boolean:memory="true"/>
   </roofItem>
-  <roofItem double:bandwidth="23.390482946000002" name="DRAM Bandwidth (single-threaded)">
+  <roofItem double:bandwidth="23.652201345000002" name="DRAM Bandwidth (single-threaded)">
    <types boolean:singleThreaded="true" boolean:memory="true"/>
   </roofItem>
-  <roofItem double:bandwidth="11727.033665319001" name="SP Vector FMA Peak">
+  <roofItem double:bandwidth="11904.505663405002" name="SP Vector FMA Peak">
    <types boolean:multiThreaded="true" boolean:compute="true"/>
   </roofItem>
-  <roofItem double:bandwidth="108.393844884" name="SP Vector FMA Peak (single-threaded)">
+  <roofItem double:bandwidth="108.164307624" name="SP Vector FMA Peak (single-threaded)">
    <types boolean:singleThreaded="true" boolean:compute="true"/>
   </roofItem>
-  <roofItem double:bandwidth="5879.9421333300006" name="DP Vector FMA Peak">
+  <roofItem double:bandwidth="5965.4680771880003" name="DP Vector FMA Peak">
    <types boolean:multiThreaded="true" boolean:compute="true"/>
   </roofItem>
-  <roofItem double:bandwidth="54.224963159000005" name="DP Vector FMA Peak (single-threaded)">
+  <roofItem double:bandwidth="54.068257799000001" name="DP Vector FMA Peak (single-threaded)">
    <types boolean:singleThreaded="true" boolean:compute="true"/>
   </roofItem>
-  <roofItem double:bandwidth="835.62465629500002" name="Scalar Add Peak">
+  <roofItem double:bandwidth="844.90774436400011" name="Scalar Add Peak">
    <types boolean:multiThreaded="true" boolean:compute="true"/>
   </roofItem>
-  <roofItem double:bandwidth="6.7806708380000007" name="Scalar Add Peak (single-threaded)">
+  <roofItem double:bandwidth="6.7564324100000004" name="Scalar Add Peak (single-threaded)">
    <types boolean:singleThreaded="true" boolean:compute="true"/>
   </roofItem>
-  <roofItem double:bandwidth="6406.0941051470008" name="SP Vector Add Peak">
+  <roofItem double:bandwidth="6476.9610924850003" name="SP Vector Add Peak">
    <types boolean:multiThreaded="true" boolean:compute="true"/>
   </roofItem>
-  <roofItem double:bandwidth="54.211260047000003" name="SP Vector Add Peak (single-threaded)">
+  <roofItem double:bandwidth="54.019691305000002" name="SP Vector Add Peak (single-threaded)">
    <types boolean:singleThreaded="true" boolean:compute="true"/>
   </roofItem>
-  <roofItem double:bandwidth="3201.1171068400004" name="DP Vector Add Peak">
+  <roofItem double:bandwidth="3234.038049534" name="DP Vector Add Peak">
    <types boolean:multiThreaded="true" boolean:compute="true"/>
   </roofItem>
-  <roofItem double:bandwidth="27.104595307" name="DP Vector Add Peak (single-threaded)">
+  <roofItem double:bandwidth="27.035880712000001" name="DP Vector Add Peak (single-threaded)">
    <types boolean:singleThreaded="true" boolean:compute="true"/>
   </roofItem>
-  <roofItem double:bandwidth="1115.0694046440001" name="Integer Scalar Add Peak">
+  <roofItem double:bandwidth="1115.210368629" name="Integer Scalar Add Peak">
    <types boolean:multiThreaded="true" boolean:compute="true"/>
   </roofItem>
-  <roofItem double:bandwidth="8.7313615330000012" name="Integer Scalar Add Peak (single-threaded)">
+  <roofItem double:bandwidth="8.7111972460000011" name="Integer Scalar Add Peak (single-threaded)">
    <types boolean:singleThreaded="true" boolean:compute="true"/>
   </roofItem>
-  <roofItem double:bandwidth="4546.726356911" name="Int64 Vector Add Peak">
+  <roofItem double:bandwidth="4603.9149510390007" name="Int64 Vector Add Peak">
    <types boolean:multiThreaded="true" boolean:compute="true"/>
   </roofItem>
-  <roofItem double:bandwidth="40.6410658" name="Int64 Vector Add Peak (single-threaded)">
+  <roofItem double:bandwidth="40.514305126000004" name="Int64 Vector Add Peak (single-threaded)">
    <types boolean:singleThreaded="true" boolean:compute="true"/>
   </roofItem>
-  <roofItem double:bandwidth="9100.6222778910014" name="Int32 Vector Add Peak">
+  <roofItem double:bandwidth="9206.275145253001" name="Int32 Vector Add Peak">
    <types boolean:multiThreaded="true" boolean:compute="true"/>
   </roofItem>
-  <roofItem double:bandwidth="81.25525887500001" name="Int32 Vector Add Peak (single-threaded)">
+  <roofItem double:bandwidth="81.106856046000004" name="Int32 Vector Add Peak (single-threaded)">
    <types boolean:singleThreaded="true" boolean:compute="true"/>
   </roofItem>
  </RoofItems>
  <MemoryTraffic arrayOf="level">
-  <level double:L1="2.6854197960000001"/>
+  <level double:L1="2.6875251520000005"/>
  </MemoryTraffic>
- <Metrics double:ProgramTime="0.22734698010000001" double:ElapsedTime="0.22734698010000001" double:ElapsedTimeMKL="0" double:PausedTime="0" boolean:WasPausing="false" unsignedInt:CPUThreads="128" ISAUsed="None" boolean:HasVNNI="false" int:CompilerMajorVersion="-1" int:VectorizedLoopsCount="0" int:FullyUnrolledCount="0" double:TotalCPUTime="1.5400000000000011" double:TotalCPUTimeMKL="0" double:TimeInVectorizedLoops="0" double:TimeInVectorizedLoopsMKL="0" double:TimeInScalarLoops="1.5300000000000011" double:TimeInScalarLoopsMKL="0" double:TimeOutsideOfAnyLoop="0.01" double:TimeOutsideOfAnyLoopMKL="0" boolean:VectorizationGain="false" double:ProgramGain="0" double:VectorizedLoopsGain="0" boolean:EfficiencyConfidence="false" double:ProgramEfficiency="0" double:VectorizedLoopsEfficiency="0" double:ReferenceEfficiency="0" double:ReferenceProgramEfficiency="0" double:TotalGFLOPCount="0.26843545600000002" double:TotalGFLOPCountMKL="0" double:TotalGFLOPS="1.1807302471399752" double:TotalGFLOPSMKL="0" double:TotalFloatAI="0.099960332607900382" double:TotalGINTOPCount="0.26948660200000008" double:TotalGINTOPCountMKL="0" double:TotalGINTOPS="1.1853537789746083" double:TotalGINTOPSMKL="0" double:TotalIntAI="0.10035175967698126" double:TotalGMixedOPCount="0.53792205800000015" double:TotalGMixedOPCountMKL="0" double:TotalGMixedOPS="2.3660840261145837" double:TotalGMixedOPSMKL="0" double:TotalMixedAI="0.20031209228488167" boolean:FLOPSfeatureOn="true" boolean:HasMKL="false" boolean:MKLUserMode="true" double:GpuTime="0" double:GpuTotalDataTransferTime="0" double:GpuEUActive="0" double:GpuEUStalled="0" double:GpuEUIdle="0" boolean:GpuFLOPSfeatureOn="false" double:GpuTotalGFLOPS="0" double:GpuTotalGINTOPS="0" GpuTermSuffix=""/>
+ <Metrics double:ProgramTime="0.22637337909999999" double:ElapsedTime="0.22637337909999999" double:ElapsedTimeMKL="0" double:PausedTime="0" boolean:WasPausing="false" unsignedInt:CPUThreads="128" ISAUsed="SSE" boolean:HasVNNI="false" int:CompilerMajorVersion="-1" int:VectorizedLoopsCount="1" int:FullyUnrolledCount="0" double:TotalCPUTime="1.7200000000000013" double:TotalCPUTimeMKL="0" double:TimeInVectorizedLoops="0.01" double:TimeInVectorizedLoopsMKL="0" double:TimeInScalarLoops="1.7100000000000013" double:TimeInScalarLoopsMKL="0" double:TimeOutsideOfAnyLoop="0" double:TimeOutsideOfAnyLoopMKL="0" boolean:VectorizationGain="false" double:ProgramGain="0" double:VectorizedLoopsGain="0" boolean:EfficiencyConfidence="false" double:ProgramEfficiency="0" double:VectorizedLoopsEfficiency="0" double:ReferenceEfficiency="0" double:ReferenceProgramEfficiency="0" double:TotalGFLOPCount="0.26869760000000004" double:TotalGFLOPCountMKL="0" double:TotalGFLOPS="1.1869664227669783" double:TotalGFLOPSMKL="0" double:TotalFloatAI="0.099979566628442845" double:TotalGINTOPCount="0.27106100500000013" double:TotalGINTOPCountMKL="0" double:TotalGINTOPS="1.1974067183944781" double:TotalGINTOPSMKL="0" double:TotalIntAI="0.10085896490988452" double:TotalGMixedOPCount="0.53975860500000017" double:TotalGMixedOPCountMKL="0" double:TotalGMixedOPS="2.3843731411614564" double:TotalGMixedOPSMKL="0" double:TotalMixedAI="0.20083853153832737" boolean:FLOPSfeatureOn="true" boolean:HasMKL="false" boolean:MKLUserMode="true" double:GpuTime="0" double:GpuTotalDataTransferTime="0" double:GpuEUActive="0" double:GpuEUStalled="0" double:GpuEUIdle="0" boolean:GpuFLOPSfeatureOn="false" double:GpuTotalGFLOPS="0" double:GpuTotalGINTOPS="0" GpuTermSuffix=""/>
 </bag>
