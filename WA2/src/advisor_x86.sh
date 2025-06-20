@@ -15,6 +15,6 @@ rm -rf bin
 mkdir -p bin
 
 make clean
-make sparseCSR
+make sparse
 
-advisor --collect=roofline --project-dir=./adv_roofline -- ./bin/sparseCSR
+advisor --collect=roofline --project-dir=./adv_roofline -- ./bin/sparse

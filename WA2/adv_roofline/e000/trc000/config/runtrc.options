@@ -10,4 +10,4 @@
 --benchmarks=dram,mcdram,cpu_cache,flop_peak,int,
 --target-gpu=none
 --
-./bin/sparseCSR
+./bin/sparse

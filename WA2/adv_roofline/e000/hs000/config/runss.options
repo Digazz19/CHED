@@ -14,4 +14,4 @@
 --mrte-type=java,python
 --opencl-trace-mode=default
 --
-./bin/sparseCSR
+./bin/sparse

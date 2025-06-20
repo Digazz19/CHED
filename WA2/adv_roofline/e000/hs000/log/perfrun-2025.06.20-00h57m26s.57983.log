@@ -1,0 +1,35 @@
+11 [139638974041152] INFO perfrun.launcher <> - Launcher main begin
+51 [139638974041152] INFO perfrun.launcher <> - MessageCatalogInit finished
+51 [139638974041152] INFO perfrun.launcher <> - Launcher instance created
+52 [139638974041152] INFO perfrun.launcher <> - argc = 6; cmdline = /share/apps-x86/ohpc/pub/apps/intel/oneapi/advisor/2024.2/bin64/advixe-runss -dump-vdso -r /tmp/advixe-tmp-mca53926/advixe-res-57944-248949701532675 --tmp-dir /tmp/advixe-tmp-mca53926 
+110 [139638974041152] INFO perfrun.launcher <> - create msngr2::ICliToolContext
+111 [139638974041152] INFO perfrun.launcher <> - create file finder object
+132 [139638847211264] INFO perfrun.launcher <> - plugin [remoteplug] was disabled because it doesn't support the given collection type.
+132 [139638847211264] INFO perfrun.launcher <> - plugin [system] was disabled because it doesn't support the given collection type.
+133 [139638847211264] INFO perfrun.vdso <> - dumping [vdso] pseudomodule
+134 [139638847211264] INFO perfrun.launcher <> - plugin [itt] was disabled because it doesn't support the given collection type.
+134 [139638847211264] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+135 [139638847211264] INFO perfrun.launcher <> - plugin [gpu] was disabled because it doesn't support the given collection type.
+135 [139638847211264] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+136 [139638847211264] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+136 [139638847211264] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+137 [139638847211264] INFO perfrun.launcher <> - plugin [mrte] was disabled because it doesn't support the given collection type.
+137 [139638847211264] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+138 [139638847211264] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+139 [139638847211264] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+139 [139638847211264] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+140 [139638847211264] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+140 [139638847211264] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+141 [139638847211264] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+141 [139638847211264] INFO perfrun.launcher <> - plugin [tpss] was disabled because it doesn't support the given collection type.
+142 [139638847211264] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+143 [139638847211264] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+143 [139638847211264] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+144 [139638847211264] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+145 [139638847211264] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+145 [139638847211264] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+146 [139638847211264] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+146 [139638847211264] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+147 [139638847211264] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+148 [139638974041152] INFO perfrun.launcher <> - Application exit code: 0
+148 [139638974041152] INFO perfrun.launcher <> - Exit code: 0
